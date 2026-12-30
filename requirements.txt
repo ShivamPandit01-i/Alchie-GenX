@@ -1,0 +1,14 @@
+streamlit
+groq
+numpy
+faiss-cpu
+pypdf
+scikit-learn
+sentence-transformers
+torch
+langchain
+langchain-core
+langchain-groq
+python-dotenv
+jupyter
+ipykernel
