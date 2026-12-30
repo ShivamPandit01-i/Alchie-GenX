@@ -1,4 +1,7 @@
-﻿
+﻿## 🚀 Live Demo
+[Try Alchie GenX](https://alchie-genx-uskyqexvtq3uvjj4y9uopz.streamlit.app/)
+
+
 # Alchie GenX
 ### Your Personal AI Workspace
 
@@ -770,4 +773,5 @@ Alchie GenX is an ongoing learning and development project focused on building p
 
 *Alchie GenX â€” Your AI. Your Space. Your Next Move.*
 '@ | Set-Content -Path README.md -Encoding utf8
+
 
